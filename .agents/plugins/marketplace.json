@@ -223,9 +223,8 @@
     {
       "name": "project-tracker",
       "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/cyber-uni/project-tracker.git",
-        "path": "packages/project-tracker"
+        "source": "npm",
+        "package": "@cyber-uni/project-tracker"
       },
       "policy": {
         "installation": "AVAILABLE",
