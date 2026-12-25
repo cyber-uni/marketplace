@@ -188,6 +188,19 @@
 			"repository": "https://github.com/cyber-uni/project-tracker",
 			"license": "MIT",
 			"keywords": ["project-tracker", "issues", "epics", "productivity", "project-management"]
+		},
+		{
+			"name": "civitas",
+			"source": {
+				"source": "git-subdir",
+				"url": "https://github.com/cyber-uni/civitas.git",
+				"path": "packages/civitas"
+			},
+			"description": "A guild of detailed personas for agent-driven software development, commissioned into your repository as skills",
+			"homepage": "https://github.com/cyber-uni/civitas#readme",
+			"repository": "https://github.com/cyber-uni/civitas",
+			"license": "MIT",
+			"keywords": ["civitas", "personas", "guild", "agent", "productivity"]
 		}
 	]
 }
