@@ -201,6 +201,19 @@
 			"repository": "https://github.com/cyber-uni/civitas",
 			"license": "MIT",
 			"keywords": ["civitas", "personas", "guild", "agent", "productivity"]
+		},
+		{
+			"name": "self-improve",
+			"source": {
+				"source": "git-subdir",
+				"url": "https://github.com/cyber-uni/self-improve.git",
+				"path": "packages/self-improve"
+			},
+			"description": "Agent self-improvement: a retrospective that turns what happened in use into lessons the owner approves.",
+			"homepage": "https://github.com/cyber-uni/self-improve",
+			"repository": "https://github.com/cyber-uni/self-improve",
+			"license": "MIT",
+			"keywords": ["retrospective", "self-improvement", "agent", "lessons", "productivity"]
 		}
 	]
 }

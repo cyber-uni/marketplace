@@ -350,6 +350,24 @@
         "agent",
         "productivity"
       ]
+    },
+    {
+      "name": "self-improve",
+      "source": {
+        "source": "npm",
+        "package": "@cyber-uni/self-improve"
+      },
+      "description": "Agent self-improvement: a retrospective that turns what happened in use into lessons the owner approves.",
+      "homepage": "https://github.com/cyber-uni/self-improve",
+      "repository": "https://github.com/cyber-uni/self-improve",
+      "license": "MIT",
+      "keywords": [
+        "retrospective",
+        "self-improvement",
+        "agent",
+        "lessons",
+        "productivity"
+      ]
     }
   ]
 }
