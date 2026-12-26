@@ -1,18 +1,19 @@
 name: deploy-pages
+
+# Publishes the site to the root of the gh-pages branch, keeping the PR previews under pr-preview/.
+# Pages must serve the gh-pages branch: see "Switching Pages source" in repobuddy/.github's README.
 on:
   push:
     branches: [main]
-  workflow_dispatch:
+  workflow_dispatch: {}
 
 permissions: {}
 
 jobs:
   deploy:
-    uses: cyber-uni/.github/.github/workflows/pnpm-deploy-pages.yml@v1
+    uses: repobuddy/.github/.github/workflows/pnpm-pages-deploy.yml@v2
     permissions:
-      contents: read
-      pages: write
-      id-token: write
+      contents: write # push to gh-pages
     with:
-      build-script: pnpm web build
-      path: apps/website/dist
+      publish-dir: apps/website/dist
+      build-command: pnpm web build
