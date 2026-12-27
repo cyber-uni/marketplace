@@ -21,19 +21,6 @@
 			"keywords": ["agent", "dispatch", "fleet"]
 		},
 		{
-			"name": "quill",
-			"source": {
-				"source": "github",
-				"repo": "cyberuni/cyber-sdd",
-				"path": "plugins/quill"
-			},
-			"description": "Documentation SDD plugin. Spec, write, and verify documentation — guides, tutorials, articles, reference pages, and READMEs — as implementation artifacts with verifiable structure.",
-			"homepage": "https://cyberuni.github.io/cyber-sdd/",
-			"repository": "https://github.com/cyberuni/cyber-sdd",
-			"license": "MIT",
-			"keywords": ["docs", "sdd"]
-		},
-		{
 			"name": "research-workbench",
 			"source": {
 				"source": "github",
@@ -60,14 +47,6 @@
 				"source": "github",
 				"repo": "cyberuni/cyber-mux",
 				"path": "packages/cyber-mux"
-			}
-		},
-		{
-			"name": "sdd",
-			"source": {
-				"source": "github",
-				"repo": "cyberuni/cyber-sdd",
-				"path": "plugins/sdd"
 			}
 		},
 		{
@@ -140,19 +119,6 @@
 			"repository": "https://github.com/repobuddy/repobuddy",
 			"license": "MIT",
 			"keywords": ["agent-skills", "repository", "github", "automation", "cli"]
-		},
-		{
-			"name": "sdd2",
-			"source": {
-				"source": "github",
-				"repo": "cyberuni/cyber-sdd",
-				"path": "packages/cyber-sdd"
-			},
-			"description": "Spec-Driven Development, second generation — the SDD process plugin and its CLI.",
-			"homepage": "https://cyberuni.github.io/cyber-sdd/",
-			"repository": "https://github.com/cyberuni/cyber-sdd",
-			"license": "MIT",
-			"keywords": ["sdd", "spec", "process", "cli"]
 		},
 		{
 			"name": "cyber-jira",
@@ -230,6 +196,19 @@
 			"repository": "https://github.com/cyber-uni/self-improve",
 			"license": "MIT",
 			"keywords": ["retrospective", "self-improvement", "agent", "lessons", "productivity"]
+		},
+		{
+			"name": "cyber-sdd",
+			"source": {
+				"source": "github",
+				"repo": "cyberuni/cyber-sdd",
+				"path": "packages/cyber-sdd"
+			},
+			"description": "Spec-Driven Development, second generation — the SDD process plugin and its CLI.",
+			"homepage": "https://github.com/cyberuni/cyber-sdd",
+			"repository": "https://github.com/cyberuni/cyber-sdd",
+			"license": "MIT",
+			"keywords": ["sdd", "spec", "process", "cli"]
 		}
 	]
 }

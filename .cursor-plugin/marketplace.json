@@ -18,19 +18,6 @@
 			"keywords": ["agent", "dispatch", "fleet"]
 		},
 		{
-			"name": "quill",
-			"source": {
-				"source": "git-subdir",
-				"url": "https://github.com/cyberuni/cyber-sdd.git",
-				"path": "plugins/quill"
-			},
-			"description": "Documentation SDD plugin. Spec, write, and verify documentation — guides, tutorials, articles, reference pages, and READMEs — as implementation artifacts with verifiable structure.",
-			"homepage": "https://cyberuni.github.io/cyber-sdd/",
-			"repository": "https://github.com/cyberuni/cyber-sdd",
-			"license": "MIT",
-			"keywords": ["docs", "sdd"]
-		},
-		{
 			"name": "research-workbench",
 			"source": {
 				"source": "github",
@@ -57,14 +44,6 @@
 				"source": "git-subdir",
 				"url": "https://github.com/cyberuni/cyber-mux.git",
 				"path": "packages/cyber-mux"
-			}
-		},
-		{
-			"name": "sdd",
-			"source": {
-				"source": "git-subdir",
-				"url": "https://github.com/cyberuni/cyber-sdd.git",
-				"path": "plugins/sdd"
 			}
 		},
 		{
@@ -214,6 +193,19 @@
 			"repository": "https://github.com/cyber-uni/self-improve",
 			"license": "MIT",
 			"keywords": ["retrospective", "self-improvement", "agent", "lessons", "productivity"]
+		},
+		{
+			"name": "cyber-sdd",
+			"source": {
+				"source": "git-subdir",
+				"url": "https://github.com/cyberuni/cyber-sdd.git",
+				"path": "packages/cyber-sdd"
+			},
+			"description": "Spec-Driven Development, second generation — the SDD process plugin and its CLI.",
+			"homepage": "https://github.com/cyberuni/cyber-sdd",
+			"repository": "https://github.com/cyberuni/cyber-sdd",
+			"license": "MIT",
+			"keywords": ["sdd", "spec", "process", "cli"]
 		}
 	]
 }

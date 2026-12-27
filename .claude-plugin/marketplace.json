@@ -58,22 +58,6 @@
       ]
     },
     {
-      "name": "sdd",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/cyberuni/cyber-sdd.git",
-        "path": "plugins/sdd"
-      },
-      "description": "Spec-Driven Development. Scaffold, validate, and maintain behavioral specs (spec.md + .feature files) for software features.",
-      "homepage": "https://cyberuni.github.io/cyber-sdd/",
-      "repository": "https://github.com/cyberuni/cyber-sdd",
-      "license": "MIT",
-      "keywords": [
-        "spec-driven",
-        "workflow"
-      ]
-    },
-    {
       "name": "aced",
       "source": {
         "source": "git-subdir",
@@ -87,22 +71,6 @@
       "keywords": [
         "eval",
         "agent-config"
-      ]
-    },
-    {
-      "name": "quill",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/cyberuni/cyber-sdd.git",
-        "path": "plugins/quill"
-      },
-      "description": "Documentation SDD plugin. Spec, write, and verify documentation — guides, tutorials, articles, reference pages, and READMEs — as implementation artifacts with verifiable structure.",
-      "homepage": "https://cyberuni.github.io/cyber-sdd/",
-      "repository": "https://github.com/cyberuni/cyber-sdd",
-      "license": "MIT",
-      "keywords": [
-        "docs",
-        "sdd"
       ]
     },
     {
@@ -231,24 +199,6 @@
       ]
     },
     {
-      "name": "sdd2",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/cyberuni/cyber-sdd.git",
-        "path": "packages/cyber-sdd"
-      },
-      "description": "Spec-Driven Development, second generation — the SDD process plugin and its CLI.",
-      "homepage": "https://cyberuni.github.io/cyber-sdd/",
-      "repository": "https://github.com/cyberuni/cyber-sdd",
-      "license": "MIT",
-      "keywords": [
-        "sdd",
-        "spec",
-        "process",
-        "cli"
-      ]
-    },
-    {
       "name": "cyber-jira",
       "source": {
         "source": "git-subdir",
@@ -367,6 +317,23 @@
         "agent",
         "lessons",
         "productivity"
+      ]
+    },
+    {
+      "name": "cyber-sdd",
+      "source": {
+        "source": "npm",
+        "package": "cyber-sdd"
+      },
+      "description": "Spec-Driven Development, second generation — the SDD process plugin and its CLI.",
+      "homepage": "https://github.com/cyberuni/cyber-sdd",
+      "repository": "https://github.com/cyberuni/cyber-sdd",
+      "license": "MIT",
+      "keywords": [
+        "sdd",
+        "spec",
+        "process",
+        "cli"
       ]
     }
   ]
