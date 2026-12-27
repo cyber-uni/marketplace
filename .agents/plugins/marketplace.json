@@ -44,19 +44,6 @@
       "category": "Productivity"
     },
     {
-      "name": "sdd",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/cyberuni/cyber-sdd.git",
-        "path": "plugins/sdd"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Productivity"
-    },
-    {
       "name": "aced",
       "source": {
         "source": "git-subdir",
@@ -100,19 +87,6 @@
         "source": "git-subdir",
         "url": "https://github.com/cyberuni/universal-plugin.git",
         "path": "packages/universal-plugin"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Productivity"
-    },
-    {
-      "name": "quill",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/cyberuni/cyber-sdd.git",
-        "path": "plugins/quill"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -249,6 +223,18 @@
       "source": {
         "source": "npm",
         "package": "@cyber-uni/self-improve"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "cyber-sdd",
+      "source": {
+        "source": "npm",
+        "package": "cyber-sdd"
       },
       "policy": {
         "installation": "AVAILABLE",
