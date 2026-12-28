@@ -85,11 +85,22 @@
 				"url": "https://github.com/cyber-uni/cyber-agentkit.git",
 				"path": "packages/cyber-agentkit"
 			},
-			"description": "An agent-harness-agnostic toolkit: the fundamental features agent tools need, working the same on every harness. Detect the running harness, check plugin dependencies, resolve layered reference documents, and lease git worktrees.",
+			"description": "Engineer your agent instructions like software. AIL, the agent instruction language, gives AGENTS.md and skills structure, so tools can catch broken references, trace what depends on a rule, and refactor safely. Also test skills, customize them without forking, and build agent tools that work across harnesses.",
 			"homepage": "https://cyber-uni.github.io/cyber-agentkit/",
 			"repository": "https://github.com/cyber-uni/cyber-agentkit",
 			"license": "MIT",
-			"keywords": ["agent-harness", "claude-code", "cursor", "codex", "copilot-cli"]
+			"keywords": [
+				"ail",
+				"agent-instruction-language",
+				"agent-instructions",
+				"agents-md",
+				"agent-skills",
+				"agent-harness",
+				"claude-code",
+				"cursor",
+				"codex",
+				"copilot-cli"
+			]
 		},
 		{
 			"name": "buddy-agent-harness",
